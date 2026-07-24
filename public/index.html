@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- Navigation Bar -->
+    <!-- ========================= -->
+
+    <nav>
+
+        <div class="logo">
+            Portfolio
+        </div>
+
+        <div class="nav-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#admin">Admin</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ========================= -->
+    <!-- Home Page -->
+    <!-- ========================= -->
+
+    <section id="home">
+
+        <div class="profile-card">
+
+            <img
+                src="image/profile.jpg"
+                alt="Profile Image"
+            >
+
+        </div>
+
+
+        <div class="intro-card">
+
+            <p>HELLO, I'M</p>
+
+            <h1>Thanushi Nishadya</h1>
+
+            <h3>Full Stack Developer & Student</h3>
+
+            <p align="justify">
+               Hello! My name is Thanushi Nishadya. 
+               I am an enthusiastic undergraduate student
+                passionate about Full Stack Development,
+                web development, software engineering, and exploring
+                new technologies. I enjoy learning new skills and 
+                building creative,user-friendly web applications.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- About Page -->
+    <!-- ========================= -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p align="justify">
+            I am a dedicated undergraduate student with a strong 
+            interest in technology and software development.
+             I am continuously improving my knowledge and practical 
+             skills in programming, web development, and database technologies. 
+             I enjoy working on projects that allow me to learn new concepts, 
+             solve problems, and develop creative solutions.
+              My goal is to become a skilled Full Stack Developer 
+              and build efficient, 
+            user-friendly applications using modern technologies.
+        </p><br>
+         <h3>Career Goal</h3>
+             <p>My ultimate objective is to become a skilled software
+              engineer where I can contribute to building innovative,
+               impactful software solutions.</p><br><br>
+
+       <h3>Hobbies</h3>
+       <ul>
+        <li>Coding & Programming – Constantly learning new languages and building tech projects.</li>
+        <li><a href="hobbies/paperQulling.html">Paper Quilling </a>– Creating intricate designs and paper art.</li>
+         
+        <li><a href="hobbies/Handcraft.html">Handicrafts </a>– Designing and crafting creative handmade pieces.</li>
+        <li>Reading – Exploring books to broaden my knowledge and perspectives.</li>
+        </ul>
+    
+        <!-- Education and Skills -->
+
+        <div class="about-container">
+
+
+            <!-- Education -->
+
+            <div class="info-card">
+
+                <h3>Education</h3>
+
+    <h4>University Education</h4>
+    <ul>
+        <li>
+            <strong>Bachelor of Science (BSc) in Physical Science (ICT)</strong>
+        </li>
+    </ul>
+
+    <p>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;University of Sri Jayewardenepura, Sri Lanka | [2025 – Present]
+    </p>
+
+    <hr>
+
+    <h4>Professional Qualifications</h4>
+
+     <ul>
+        <li>
+            <strong>CEFR A2 Key English Qualification (Grade B)</strong>
+        </li>
+    </ul>
+
+    <p>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cambridge College of British English | 2024 (160 Hours)
+    </p>
+     <ul>
+        <li>
+            <strong>National Certificate in Computer Applications Assistant (NVQ Level 3)</strong>
+        </li>
+    </ul>
+
+    <p>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  TVEC Sri Lanka | 2024
+    </p>
+    <hr>
+     <h3>School Education</h3>
+     <ul>
+        <li>
+            <strong>G.C.E. Advanced Level / Ordinary Level</strong>
+        </li>
+    </ul>
+     <p> 
+         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; H / Weeraketiya Rajapaksha Central College | [2014-2023]
+    </p>
+            </div>
+
+
+            <!-- Skills -->
+
+            <div class="info-card">
+
+                <h3>Skills</h3>
+
+                <div class="skills">
+
+                    <span>HTML</span>
+
+                    <span>CSS</span>
+
+                    <span>JavaScript</span>
+
+                    <span>Java</span>
+
+                    <span>MySQL</span>
+
+                    <span>MongoDB</span>
+
+                    <span>Node.js</span>
+
+                    <span>Express</span>
+
+                    <span>Git & GitHub</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contact -->
+
+        <div class="contact-card">
+
+            <h3>Contact</h3>
+
+           <p>
+            <i class="fa-solid fa-envelope"></i>
+            <strong>Email:</strong><br>
+            <a href="mailto:thanushinishadyakla@gmail.com">
+                thanushinishadyakla@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <i class="fa-solid fa-phone"></i>
+            <strong>Phone:</strong><br>
+            074 174 6409
+        </p>
+
+        <p>
+            <i class="fa-brands fa-github"></i>
+            <strong>GitHub:</strong><br>
+            <a href="https://github.com/Thanushi979" target="_blank">
+                github.com/Thanushi979
+            </a>
+        </p>
+        
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- Projects Page -->
+    <!-- ========================= -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <p>
+            Browse my latest projects and the technologies
+            I use to build applications.
+        </p>
+
+
+        <!--
+            IMPORTANT:
+
+            Projects will be loaded from MongoDB
+            using JavaScript.
+
+            JavaScript will insert project cards
+            inside this container.
+        -->
+
+        <div
+            class="project-container"
+            id="projectContainer"
+        >
+
+            <!-- MongoDB Projects will appear here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- Admin Page -->
+    <!-- ========================= -->
+
+    <section id="admin">
+
+        <h2>Admin</h2>
+
+
+        <!-- ========================= -->
+        <!-- Add / Update Project Form -->
+        <!-- ========================= -->
+
+        <div class="admin-form">
+
+            <h3>Add / Update Project</h3>
+
+
+            <!-- Project Title -->
+
+            <label for="projectTitle">
+                Project Title
+            </label>
+
+            <input
+                type="text"
+                id="projectTitle"
+                placeholder="Project title"
+            >
+
+
+            <!-- Description -->
+
+            <label for="projectDescription">
+                Description
+            </label>
+
+            <textarea
+                id="projectDescription"
+                placeholder="Short project description"
+            ></textarea>
+
+
+            <!-- Technologies -->
+
+            <label for="projectTechnologies">
+                Technologies
+            </label>
+
+            <input
+                type="text"
+                id="projectTechnologies"
+                placeholder="HTML, CSS, JavaScript"
+            >
+
+
+            <!-- Project Link -->
+
+            <label for="projectLink">
+                Project Link
+            </label>
+
+            <input
+                type="text"
+                id="projectLink"
+                placeholder="https://github.com/username/project"
+            >
+
+
+            <!-- Save / Update Button -->
+
+            <button id="saveProject">
+                Save Project
+            </button>
+
+
+            <!-- Reset Button -->
+
+            <button
+                type="button"
+                onclick="clearForm()"
+            >
+                Reset
+            </button>
+
+        </div>
+
+
+        <!-- ========================= -->
+        <!-- Project Management List -->
+        <!-- ========================= -->
+
+        <div class="admin-projects">
+
+            <h3>Projects</h3>
+
+
+            <!--
+                IMPORTANT:
+
+                Projects from MongoDB will be displayed here.
+
+                JavaScript will automatically create:
+
+                - Project Title
+                - Description
+                - Technologies
+                - View Project
+                - Edit Button
+                - Delete Button
+            -->
+
+            <div id="adminProjectList">
+
+                <!-- MongoDB Projects will appear here -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- Footer -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <p>
+            © 2026 My Portfolio. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
